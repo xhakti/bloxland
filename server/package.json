@@ -4,15 +4,14 @@
   "description": "scaffold for express server",
   "main": "./server/server.ts",
   "scripts": {
-    "start": "node dist/server/server.js",
-    "dev": "nodemon --watch 'server/**/*.ts' --exec ts-node server/server.ts",
-    "build": "tsc",
+    "start": "node init && node dist/server/server.js",
+    "dev": "node init && nodemon --watch 'server/**/*.ts' --exec ts-node server/server.ts",
+    "build": "node init && tsc",
     "test": "echo \"Error: no test specified\" && exit 1",
     "generate": "drizzle-kit generate",
     "migrate": "drizzle-kit migrate",
     "push": "drizzle-kit push",
     "seed": "ts-node server/scripts/seed.ts"
-
   },
   "author": "",
   "license": "ISC",
